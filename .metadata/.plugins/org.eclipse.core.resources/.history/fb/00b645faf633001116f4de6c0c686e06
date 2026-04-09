@@ -1,0 +1,5 @@
+package com.besent.entity;
+
+public class user {
+
+}
